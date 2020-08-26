@@ -1,4 +1,4 @@
-CREATE TABLE team (
+`CREATE TABLE team (
 	id BINARY(16) NOT NULL,
 	user_id BINARY(16) NOT NULL,
 	name VARCHAR(50) NOT NULL,
@@ -17,3 +17,4 @@ CREATE TABLE team (
 	INDEX `user_id` (`user_id`),
 	CONSTRAINT `FK_team_user` FOREIGN KEY (`user_id`) REFERENCES `PRt0QyNtiw`.`user` (`id`) ON UPDATE NO ACTION ON DELETE NO ACTION
 );
+`
