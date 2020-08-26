@@ -1,9 +1,6 @@
-`CREATE TABLE team (`
-	`id BINARY(16) NOT NULL,`
-	`user_id BINARY(16) NOT NULL,`
-
-
-
+CREATE TABLE team (
+	id BINARY(16) NOT NULL,
+        user_id BINARY(16) NOT NULL,
 	name VARCHAR(50) NOT NULL,
 	sponser VARCHAR(50) NOT NULL,
 	jersey VARCHAR(50) NOT NULL,
@@ -20,4 +17,3 @@
 	INDEX `user_id` (`user_id`),
 	CONSTRAINT `FK_team_user` FOREIGN KEY (`user_id`) REFERENCES `PRt0QyNtiw`.`user` (`id`) ON UPDATE NO ACTION ON DELETE NO ACTION
 );
-`
