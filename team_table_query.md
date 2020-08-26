@@ -1,6 +1,9 @@
 `CREATE TABLE team (`
-	`id BINARY(16) NOT NULL, \n`
-	`user_id BINARY(16) NOT NULL, \n`
+	`id BINARY(16) NOT NULL,`
+	`user_id BINARY(16) NOT NULL,`
+
+
+
 	name VARCHAR(50) NOT NULL,
 	sponser VARCHAR(50) NOT NULL,
 	jersey VARCHAR(50) NOT NULL,
