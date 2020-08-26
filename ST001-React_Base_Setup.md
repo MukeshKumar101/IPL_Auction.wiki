@@ -1,4 +1,6 @@
-1. Route config
-1. Axios and error handling
-1. Header
-1. Navigation bar
+* [Route Config](https://github.com/MukeshKumar101/IPL_Auction/wiki/Route Config)
+* [Axios and error handling](https://github.com/MukeshKumar101/IPL_Auction/wiki/Axios and error handling)
+* [Header](https://github.com/MukeshKumar101/IPL_Auction/wiki/Header)
+* [Route Config](https://github.com/MukeshKumar101/IPL_Auction/wiki/Navigation bar)
+
+
