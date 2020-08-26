@@ -1,0 +1,1 @@
+[Database Setup](https://github.com/MukeshKumar101/IPL_Auction/wiki/Backend-Database-Dependencies)
