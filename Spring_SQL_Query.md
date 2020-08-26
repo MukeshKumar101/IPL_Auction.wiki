@@ -1,1 +1,1 @@
-.
+[player_table_query](https://github.com/MukeshKumar101/IPL_Auction/wiki/player_table_query)
