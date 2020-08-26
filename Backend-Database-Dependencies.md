@@ -1,11 +1,9 @@
 1. Schema creation
-   * Tables creation
-   * Column creation
+   * Prepare query for creating tables(user, player, auction, team).
+   * Execute the query for table creation. 
 
-2. Create ConnectionService class
+2. Validate the DbCredentials using ConnectionService class.
 
-3. Check the Connection using DB Credentials
+3. Connection Establishment.
 
-4. Connection Established
-
-5. Class Diagram
+4. Class Diagram.
