@@ -3,7 +3,7 @@
 ## Jobs to be Done:
      * Create a functional component 
      * It receives props from the parent component
-     * The values are set in the Input tag
+     * The values are set in the Input tag and label
      * Prototypes are set to the input for checking the type
 ## Heading:
 ### Generic input component
