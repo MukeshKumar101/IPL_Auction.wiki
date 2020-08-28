@@ -49,7 +49,7 @@ Note:
    disabled={disabled}
    placeholder={placeholder}
    onChange={onChange}
-   fieldName={"UserName"}
+   fieldName={fieldName}
 />
 ```
 ## Implementation Plan:
