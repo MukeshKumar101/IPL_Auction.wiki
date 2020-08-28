@@ -37,7 +37,21 @@ const input = [
 
 Note:
    > The label acts as a placeholder in the outlined textbox. 
-    > so, we will give placeholder as an empty string and give exact field name in the label tag
+   > so, we will give placeholder as an empty string and give exact field name in the label tag
+
+* sample usage
+```
+<input
+   id={id}
+   type={type}
+   value={value}
+   checked={checked}
+   disabled={disabled}
+   placeholder={placeholder}
+   onChange={onChange}
+/>
+<label>{fieldName}</label>
+```
 
 
 
