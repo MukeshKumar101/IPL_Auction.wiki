@@ -29,7 +29,7 @@
           },
 
   	 {
- 	  type: 'checkbox'
-          onCheckbox: function,
-          onChange: function
+ 	    type: 'checkbox'
+            onCheckbox: function,
+            onChange: function
           }
