@@ -36,6 +36,7 @@
 
 
 Note:
-  The label acts as a placeholder in the outlined textbox. so, we will give placeholder as an empty string and give exact field name in the label tag
+    The label acts as a placeholder in the outlined textbox. 
+    so, we will give placeholder as an empty string and give exact field name in the label tag
 
           
