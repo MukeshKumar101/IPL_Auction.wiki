@@ -12,7 +12,7 @@
 * props contain id, type, value, disabled, onChange, checked, onCheckbox, fieldName, and placeholder
 
 * sample props
-        ```java
+        ```
         const input = [
             {
  	        type: 'text',
@@ -40,4 +40,10 @@
 Note:
    > The label acts as a placeholder in the outlined textbox. 
     > so, we will give placeholder as an empty string and give exact field name in the label tag
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
 
