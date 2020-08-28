@@ -16,18 +16,9 @@
         const input = [
             
             ```
-     	 {
- 	  type: 'radio',
- 	  value: '0' or '1',
-          checked: function,
-          onChange: function
-          },
+     	 
 
-  	 {
- 	    type: 'checkbox'
-            onCheckbox: function,
-            onChange: function
-          }
+  	 
 
            ```
 
@@ -44,6 +35,17 @@ const input = [
         placeholder: " ",
         onChange: function 
     },
+    {
+ 	type: 'radio',
+        value: '0' or '1',
+        checked: function,
+        onChange: function
+    },
+    {
+        type: 'checkbox'
+        onCheckbox: function,
+        onChange: function
+    }
 
 ```
 
