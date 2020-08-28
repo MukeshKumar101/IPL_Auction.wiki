@@ -89,7 +89,6 @@ Input.propTypes = {
   value: PropTypes.string,
   onChange: PropTypes.func,
   placeholder: PropTypes.string,
-  fieldName: propTypes.string
 };
 export default Input;
 ```
