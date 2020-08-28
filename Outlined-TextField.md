@@ -39,11 +39,11 @@ Note:
 ```
 const input = [
     {
- 	        type: 'text',
- 	        value: 'System Environment',
- 	        placeholder: " ",
-                onChange: function 
-            },
+        type: 'text',
+        value: 'System Environment',
+        placeholder: " ",
+        onChange: function 
+    },
 
 ```
 
