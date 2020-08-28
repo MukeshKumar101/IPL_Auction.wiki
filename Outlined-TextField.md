@@ -14,12 +14,12 @@
 * sample props
 
 const input = [
-  {
- 	  type: 'text',
- 	  value: 'System Environment',
- 	  placeholder: 'Enter a parameter',
+          {
+ 	    type: 'text',
+ 	    value: 'System Environment',
+ 	    placeholder: " ",
                    onChange: function 
-  },
+         },
 
      	 {
  	  type: 'radio',
