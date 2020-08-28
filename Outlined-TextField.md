@@ -12,7 +12,7 @@
 * props contain id, type, value, disabled, onChange, checked, onCheckbox, fieldName, and placeholder
 
 * sample props
-```
+```javascript
 const input = [
     {
         type: 'text',
@@ -40,7 +40,7 @@ Note:
    > so, we will give placeholder as an empty string and give exact field name in the label tag
 
 * sample usage
-```
+```javascript
 <input
    id={id}
    type={type}
