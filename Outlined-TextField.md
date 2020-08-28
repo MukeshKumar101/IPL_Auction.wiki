@@ -14,12 +14,7 @@
 * sample props
         ```
         const input = [
-            {
- 	        type: 'text',
- 	        value: 'System Environment',
- 	        placeholder: " ",
-                onChange: function 
-            },
+            
             ```
      	 {
  	  type: 'radio',
@@ -43,6 +38,12 @@ Note:
 
 ```
 const input = [
+    {
+ 	        type: 'text',
+ 	        value: 'System Environment',
+ 	        placeholder: " ",
+                onChange: function 
+            },
 
 ```
 
