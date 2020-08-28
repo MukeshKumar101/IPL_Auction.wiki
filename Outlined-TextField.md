@@ -12,7 +12,7 @@
 * props contain id, type, value, disabled, onChange, checked, onCheckbox, fieldName, and placeholder
 
 * sample props
-        ```
+        ```java
         const input = [
             {
  	        type: 'text',
