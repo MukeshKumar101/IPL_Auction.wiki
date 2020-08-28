@@ -14,12 +14,12 @@
 * sample props
         ```
         const input = [
-          {
- 	    type: 'text',
- 	    value: 'System Environment',
- 	    placeholder: " ",
-            onChange: function 
-         },
+            {
+ 	        type: 'text',
+ 	        value: 'System Environment',
+ 	        placeholder: " ",
+                onChange: function 
+            },
 
      	 {
  	  type: 'radio',
@@ -33,6 +33,7 @@
             onCheckbox: function,
             onChange: function
           }
+
            ```
 
 
