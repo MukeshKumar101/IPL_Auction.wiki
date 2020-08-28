@@ -33,6 +33,6 @@
             onCheckbox: function,
             onChange: function
           }
-* Sample usage
+Sample usage
    <input
           
