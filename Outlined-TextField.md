@@ -16,7 +16,7 @@
 const input = [
     {
         type: 'text',
-        value: 'System Environment',
+        value: 'John',
         placeholder: " ",
         onChange: function 
     },
@@ -37,7 +37,7 @@ const input = [
 
 Note:
    > The label acts as a placeholder in the outlined textbox. 
-   > so, we will give placeholder as an empty string and give exact field name in the label tag
+   > so, we will give placeholder as an empty string and give exact field name in the label tag.## 
 
 * sample usage
 ```javascript
@@ -51,6 +51,47 @@ Note:
    onChange={onChange}
 />
 <label>{fieldName}</label>
+```
+## Implementation Plan:
+### import the required dependencies
+```javascript
+ import React from "react";
+ import PropTypes from 'prop-types';
+```
+### create a function component
+``` javascript
+const Input = (props) => {
+  const { id, type, value, checked, disabled, placeholder, onChange, fieldName } = props;
+  return (
+    <div>
+      <div>
+        <input
+          id={id}
+          type={type}
+          value={value}
+          checked={checked}
+          disabled={disabled}
+          placeholder={placeholder}
+          onChange={onChange}
+        />
+        <label>{fieldName}</label> 
+      </div>
+    </div>
+  );
+};
+```
+### Prototypes for the inputs
+```javascript
+Input.propTypes = {
+  type: PropTypes.string,
+  checked: PropTypes.bool,
+  disabled: PropTypes.bool,
+  value: PropTypes.string,
+  onChange: PropTypes.func,
+  placeholder: PropTypes.string,
+  fieldName: propTypes.string
+};
+export default Input;
 ```
 
 
