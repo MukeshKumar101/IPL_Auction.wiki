@@ -49,8 +49,8 @@ Note:
    disabled={disabled}
    placeholder={placeholder}
    onChange={onChange}
+   fieldName={"UserName"}
 />
-<label>{fieldName}</label>
 ```
 ## Implementation Plan:
 ### import the required dependencies
