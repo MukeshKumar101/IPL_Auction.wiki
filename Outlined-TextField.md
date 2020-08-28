@@ -33,8 +33,7 @@
             onCheckbox: function,
             onChange: function
           }
-* Sample usage:
-       <input>
-            id={id}
+Note:
+  The label acts as a placeholder in outlined textbox. so, we will give placeholder as an empty string and give exact field name in the label tag
 
           
