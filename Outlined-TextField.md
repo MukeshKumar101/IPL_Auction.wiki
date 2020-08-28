@@ -13,7 +13,7 @@
 
 * sample props
 
-const input = [
+   const input = [
           {
  	    type: 'text',
  	    value: 'System Environment',
