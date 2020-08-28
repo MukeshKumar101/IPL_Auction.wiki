@@ -42,8 +42,7 @@ Note:
     > so, we will give placeholder as an empty string and give exact field name in the label tag
 
 ```
-function test() {
-  console.log("notice the blank line before this function?");
-}
+const input = [
+
 ```
 
