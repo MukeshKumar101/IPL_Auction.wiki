@@ -10,36 +10,81 @@
 
 ***
 
-# onSearchFileFromLocal():
+## onSearchFileFromLocal():
 > This event will be triggered when the browse file button is selected from the player's page
 
-## Possibilities:
-* triggeredWithoutNetwork()
+### Possibilities:
 * cancelledWithoutSelectingAnyFile()
 * desiredFileIsFound()
 * desiredFileIsNotFound()
 
-### Jobs to be done:
-1. Open the user's local machine directory.
+Jobs to be done:
+ 1. Open the user's local machine directory.
 
 
 ***
 
-# onSelectFileFromLocal():
+## onSelectFileFromLocal():
 > This event will be triggered once a file is been selected from the local directory (proceeded from onSearchFileFromLocal())
-> Supported file extensions: .xlxs, .xls, .cvv 
+>> Supported file extensions: .xlxs, .xls, .cvv 
 
-## Possiblities:
+### Possiblities:
 * selectedFileWithUnsupportedFormat()
-### Jobs to be done:
-      1. error with message "file is unsupported" must be displayed in the player's page
+   * Jobs to be done:
+      1. Display error with message "file is unsupported" in the player's page
 
 ***
 
 * selectedFileWithSupportedFormat()
-### Jobs to be done:
+   * Jobs to be done:
       1. The path of the file must be set in the file-path-input
-      2. The data in the file must be in the player input-fields(can be random)
+***
 
+## onUpload()
+>This event will be triggered when the user confirms the path in the file-path-input and clicks upload
+>>Pre-requisite: _A valid file-path must be provided in the file-path-input_
+
+### Possibilities:
+ * invalidPathIsProvided() (hard-coded by user)
+    * Jobs to be done:
+       1. Display error with message "Provide a valid path" 
+
+ * providedPathWithUnsupportedFile() (hard-coded by user)
+    * Jobs to be done:
+       1. Display error with message "file is unsupported"
+
+ * uploadsWithValidPath()
+    * Jobs to be done:
+       1. Prepare the data fetched from the local machine
+       2. Set the prepared data to the player's input(can be random)
 
 ***
+
+## onMappingInputValue()
+> This event will is used to map the player's details(input-name) with the column of the prepared/fetched data (output of the upload())
+>> Pre-requisite: _input values should have been set(positive scenerio of onUpload() should have occured)_
+
+### Possiblities:
+   * mappedWithWrongColumn()
+      * Jobs to be done:
+           1. Display error with message "unsupported input value"
+
+   * mappedWithMatchingColumn()
+      * Jobs to be done:
+           1. Set the selected column value to the corresponding input field
+
+***
+
+## onSubmit()
+> This event will be triggered to store the player details(data) to the database.
+>> Pre-requisite: _All player-input-fields must be filled (onMappingInputValue() with positive scenerio)_
+
+### Possibilities:
+ * submitWithoutInternet()
+    * Jobs to be done:
+         1. Display an error with the message "Connection could not be established, please check the internet!"
+
+ * submitWithoutInternet()
+    * Jobs to be done:
+         1. Request a post-api-call to store the player's details.
+  
