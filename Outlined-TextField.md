@@ -9,8 +9,27 @@
 ### Generic input component
 * @param - props
 
-* props contain id, type, value, disabled, onChange, checked, onCheckbox and placeholder
+* props contain id, type, value, disabled, onChange, checked, onCheckbox, fieldName, and placeholder
 
 * sample props
 
 const input = [
+{
+ 	  type: 'text',
+ 	  value: 'System Environment',
+ 	  placeholder: 'Enter a parameter',
+                   onChange: function 
+  },
+
+     	 {
+ 	  type: 'radio',
+ 	  value: '0' or '1',
+                   checked: function,
+                   onChange: function
+          },
+
+  	 {
+ 	  type: 'checkbox',
+                   onCheckbox: function,
+                   onChange: function
+          }
