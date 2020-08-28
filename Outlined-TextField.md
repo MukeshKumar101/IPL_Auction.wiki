@@ -35,12 +35,4 @@
           }
 * Sample usage
     <input
-          id={id}
-          type={type}
-          value={value}
-          checked={checked}
-          disabled={disabled}
-          placeholder={placeholder}
-          onChange={onChange}
-        />
-        <label>{fieldName}</label>
+          
