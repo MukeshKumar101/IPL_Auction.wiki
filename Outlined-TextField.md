@@ -34,5 +34,5 @@
             onChange: function
           }
 * Sample usage:
-                                            bdf,n
+       <input>
           
