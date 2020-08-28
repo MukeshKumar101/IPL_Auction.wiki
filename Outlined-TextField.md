@@ -13,23 +13,23 @@
 
 * sample props
 
-               const input = [
+     const input = [
           {
  	    type: 'text',
  	    value: 'System Environment',
  	    placeholder: " ",
-                   onChange: function 
+            onChange: function 
          },
 
      	 {
  	  type: 'radio',
  	  value: '0' or '1',
-                   checked: function,
-                   onChange: function
+          checked: function,
+          onChange: function
           },
 
   	 {
- 	  type: 'checkbox',
-                   onCheckbox: function,
-                   onChange: function
+ 	  type: 'checkbox'
+          onCheckbox: function,
+          onChange: function
           }
