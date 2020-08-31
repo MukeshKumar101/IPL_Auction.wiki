@@ -36,7 +36,7 @@ To prepare to drop down component
 * Create DropDown component
 * Pass props to that component
 ### Destructure props
-* Properties id,value, onChange, option, isPlaceholderHidden are assinged to props const { id, value, onChange, option, isPlaceholderHidden } = props;
+* Properties **id,value, onChange, option, isPlaceholderHidden** are assinged to props const { id, value, onChange, option, isPlaceholderHidden } = props;
 ### Get props and set props
 * Set values to select and option-tag from destructured props in return()
 
