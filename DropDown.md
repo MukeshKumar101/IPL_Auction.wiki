@@ -31,15 +31,15 @@ To prepare to drop down component
 *    Destructure props
 *    Get destructured props and set props
 ## Implementation Plan
-Create Component DropDown
-Create dropDown.component.js
-Create DropDown component
-Pass props to that component
-Destructure props
-Properties id,value, onChange, option, isPlaceholderHidden are assinged to props const { id, value, onChange, option, isPlaceholderHidden } = props;
-Get props and set props
-Set values to select and option tag from destructured props in return()
+### Create Component DropDown
+* Create dropDown.component.js
+* Create DropDown component
+* Pass props to that component
+### Destructure props
+* Properties id,value, onChange, option, isPlaceholderHidden are assinged to props const { id, value, onChange, option, isPlaceholderHidden } = props;
+### Get props and set props
+* Set values to select and option-tag from destructured props in return()
 
-Set props id, value, onChange to select
+* Set props id, value, onChange to select
 
-If length is not equal to zero, then map each data to using map() and add key to each option
+* If length is not equal to zero, then map each data to using map() and add a key to each option
