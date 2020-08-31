@@ -43,3 +43,5 @@ To prepare to drop down component
 * Set props id, value, onChange to select
 
 * If length is not equal to zero, then map each data to using map() and add a key to each option
+* If length is equal to zero, then show the option like **'No data found'**
+* Export the DropDown component
