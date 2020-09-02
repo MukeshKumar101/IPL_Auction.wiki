@@ -12,7 +12,6 @@ const value = "Batsman";
 const onChange = onRoleChange();
 const options = [Batsman, Bowler, Wicket-Keeper,All-Rounder]
 const isPlaceholderHidden= {true}
-const customizeClassName = {classes.dropDown}
 ```
 * sample usage
 ``` javascript
@@ -22,7 +21,6 @@ const customizeClassName = {classes.dropDown}
    onChange= {onChange} 
    option={options} 
    isPlaceholderHidden={isPlaceholderHidden}
-   className={customizeClassName ? [customizeClassName] : default className}
 /> 
 ```
 ## Problem Statement
