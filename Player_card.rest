@@ -23,29 +23,35 @@
     <div class="row">
       <div class="container">
         <div id="playerCard" class="col-6 mx-auto mt-3">
-          <div class="card bg-dark text-dark border border-success p-4 rounded">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQumd3ec1jKtn27J1uUdpLwBJutkUr0ixZKlQ&usqp=CAU"
-              alt=""
-              class="card-img img-fluid"
-            />
-            <!-- <div class="card-img-overlay">
-              <div class="card-body justify-content-bottom">
-                <img
-                  src=""
-                  alt=""
-                  class="img-thumbnail img-fluid"
-                />
+          <div class="card bg-transparent text-white p-2 rounded">
+            <div class="d-inline-flex">
+              <div class="d-flex flex-column order-1">
+                <i class="fas fa-plane-departure"></i>
+                <i class="mt-2 fab fa-redhat"></i>
               </div>
-            </div> -->
-            <div class="card-body text-center p-2 bg-warning">
-              <div class="display-4 bg-dark text-white p-2">
+              <div class="div order-2 ml-2 flex-grow-1">
+                <img
+                  id="playerOriginImg"
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQumd3ec1jKtn27J1uUdpLwBJutkUr0ixZKlQ&usqp=CAU"
+                  alt=""
+                  class="card-img img-fluid"
+                />
+                <!-- <img
+                    id="playerImg"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTeqVcu58ZPsf4qS4uFjigXbC3Q47lEDN7h0Q&usqp=CAU"
+                    alt=""
+                    class="img-fluid img-thumbnail"
+                  /> -->
+              </div>
+            </div>
+            <div class="card-body text-center p-2">
+              <div class="h1 text-dark bg-light p-2">
                 MS Dhoni <small>(IND)</small>
               </div>
               <form>
                 <div class="form-row py-2">
                   <div class="col">
-                    <label for="Role">Role</label>
+                    <label for="Role" class="h4">Role</label>
                   </div>
                   <div class="col">
                     <input type="text" class="form-control" />
@@ -53,7 +59,7 @@
                 </div>
                 <div class="form-row py-2">
                   <div class="col">
-                    <label for="Batting Style">Batting Style</label>
+                    <label for="Batting Style" class="h4">Batting Style</label>
                   </div>
                   <div class="col">
                     <input type="text" class="form-control" />
@@ -61,16 +67,16 @@
                 </div>
                 <div class="form-row py-2">
                   <div class="col">
-                    <label for="Bowling Style">Bowling Style</label>
+                    <label for="Bowling Style" class="h4">Bowling Style</label>
                   </div>
                   <div class="col">
                     <input type="text" class="form-control" />
                   </div>
                 </div>
               </form>
-              <hr class="bg-dark" />
+              <hr class="bg-white" />
               <form class="form-inline justify-content-center">
-                <label for="Base Price">Base Price</label>
+                <label for="Base Price" class="h4">Base Price</label>
                 <input type="text" class="ml-4 form-control" />
               </form>
             </div>
@@ -96,3 +102,25 @@
     ></script>
   </body>
 </html>
+
+CSS:
+
+#playerCard {
+  background: url("https://lh3.googleusercontent.com/proxy/yMwZQK-bktepE33Nb3Fdm7QLE4kXSfao-RJasREuRZGekqIO7q-1LPB1Ljxgu0uVuKn41CfLrE0fsYFEueVIs_ZRe5aH-kRczQ-TSDkAVDqk34ujvbcQ2dijrD6gIPp-Q_Gg5gHj22B_EpX6ZpDk");
+  background-attachment: local;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border: 5px solid cyan;
+  border-radius: 15px;
+  padding: 2px;
+}
+
+
+#playerImg {
+  position: absolute;
+  width: 40%;
+  max-width: 400px;
+  max-height: 300px;
+  top: 20%;
+  left: 20%;
+}
