@@ -9,7 +9,7 @@
 * Each menu must be separated by a vertical line that fits the navigation bar.
 
 ### Possibilities
-*
+* The Navigation bar and SideDrawer menu should be loaded based on user role(Admin & User/Buyer)
 * When the display is in the mobile view the navigation bar must be turned into a hamburger menu.
 * On clicking(MobileView) the hamburger menu drawer should move from left to right.  
 * Each menu has to perform an operation based on the functionalities allocated to it.
