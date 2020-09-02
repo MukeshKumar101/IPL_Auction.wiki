@@ -59,7 +59,7 @@
   ## Possibilities
       * priceNotWithinRange()
          * Jobs to be done:
-            1. Display an error with message " Provide the price within the range "
+            1. Display an error with message " Provide the price within the range (10L to 80L)"
 
       * containsUnsupportedCharacter()
          * Jobs to be done:
