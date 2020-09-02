@@ -71,6 +71,86 @@ The Navbar subfolder will have the following files:
 `export default Navbar;`
 
 
+* Create another subfolder named BackDrop
+
+The BackDrop subfolder has the following files
+
+**Backdrop.js**
+
+`import React from 'react';`
+`import './Backdrop.css';`
+`const Backdrop = props => (`
+    `<div className="backdrop" onClick={props.click}/>`
+`);`
+`export default Backdrop;`
+
+* Create a subfolder named SideDrawer
+
+The SideDrawer folder will have the following files
+
+**SideDrawer.js**
+`import React from 'react';
+import './SideDrawer.css';
+import authentication from '../../authentication';
+import {NavLink} from 'react-router-dom';
+
+const SideDrawer = props => {
+
+    let isAdmin = authentication.isAdmin;
+    let drawer = "side-drawer";
+    if(props.show) {
+        console.log("props")
+        drawer = "side-drawer open"
+    }
+    return(
+    <nav className={drawer}>
+            <NavLink to="/home" className="sidedrawer_list" activeClassName="sidedrawer_list_active"  >
+                <div >
+                    <span className="menu_title">HOME</span>
+                </div>
+            </NavLink>
+            <NavLink to="/players" className="sidedrawer_list" activeClassName="sidedrawer_list_active">
+                <div>
+                    <span className="menu_title">PLAYERS</span>
+                </div>
+            </NavLink>
+            <NavLink to="/teamdetails" className="sidedrawer_list" activeClassName="sidedrawer_list_active">
+                <div>
+                    <span className="menu_title">TEAM DETAILS</span>
+                </div>
+            </NavLink>
+            {isAdmin && <NavLink to="/auction" className="sidedrawer_list" activeClassName="sidedrawer_list_active">
+                <div>
+                    <span className="menu_title">AUCTION</span>
+                </div>
+            </NavLink>}
+            <NavLink to="/golive" className="sidedrawer_list" activeClassName="sidedrawer_list_active">
+                <div>
+                    <span className="menu_title">GO LIVE<span className="reddot"/></span>
+                </div>
+            </NavLink>
+    </nav>
+    )   
+};
+export default SideDrawer;`
+
+**DrawerButton.js**
+
+`import React from 'react';
+import './DrawerButton.css';
+
+const DrawerButton = props => (
+    <button className="button" onClick={props.click}>
+        <div className="button_line"/>
+        <div className="button_line"/>
+        <div className="button_line"/>
+    </button>
+);
+export default DrawerButton;`
+
+
+
+
 
     
     
