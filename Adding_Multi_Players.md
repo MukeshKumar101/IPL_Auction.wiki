@@ -55,9 +55,13 @@ Jobs to be done:
 
  * uploadsWithValidPath()
     * Jobs to be done:
-       1. Prepare the data fetched from the local machine
+       1. Make a post-api-call to convert the raw fetched data to a prepared list of players data
        2. Set the prepared data to the player's input(can be random)
 
+* uploadsWithoutInternet()
+    * Jobs to be done:
+       1. Display error with the message "Connection could not be established, please check the internet!"
+ 
 ***
 
 ## onMappingInputValue()
@@ -86,5 +90,5 @@ Jobs to be done:
 
  * submitWithoutInternet()
     * Jobs to be done:
-         1. Request a post-api-call to store the player's details.
+         1. Request a post-API-call to store the player's details.
   
