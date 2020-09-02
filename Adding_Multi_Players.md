@@ -91,4 +91,5 @@ Jobs to be done:
  * submitWithoutInternet()
     * Jobs to be done:
          1. Request a post-API-call to store the player's details.
+         2. clear all the input fields
   
