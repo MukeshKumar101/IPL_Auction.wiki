@@ -136,17 +136,17 @@ export default SideDrawer;`
 
 **DrawerButton.js**
 
-`import React from 'react';
-import './DrawerButton.css';
+`import React from 'react';`
+`import './DrawerButton.css';`
 
-const DrawerButton = props => (
-    <button className="button" onClick={props.click}>
-        <div className="button_line"/>
-        <div className="button_line"/>
-        <div className="button_line"/>
-    </button>
-);
-export default DrawerButton;`
+`const DrawerButton = props => (`
+    `<button className="button" onClick={props.click}>`
+        `<div className="button_line"/>`
+        `<div className="button_line"/>`
+        `<div className="button_line"/>`
+    `</button>`
+`);`
+`export default DrawerButton;`
 
 
 
