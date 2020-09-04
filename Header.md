@@ -13,4 +13,4 @@ To create a header.
 
 ### Implementation Plan
 * Create a folder and name it as Header for maintaining the components.
-* Create a js folder and name it as Header.js for maintaining header component. 
+* Create a js file and name it as Header.js for maintaining header component. 
