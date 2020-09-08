@@ -29,9 +29,14 @@
   value={fieldConfig.value}
 />
 ```
-     {error[fieldConfig.bindingKey]}
-     The element will display an error message for each input's value
-     Maintained error in the state for each input
+*      {error[fieldConfig.bindingKey]}
+*      The element will display an error message for each input's value
+*      Maintained error in the state for each input
+
+* If the **component** is a **dropDown**, then set configurations to button component
+## Sample fieldConfig for dropDown component
+
+ 
 
 
 
