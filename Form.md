@@ -73,10 +73,10 @@
 * Declare a const variable store state of error in it
 * Declare a const variable store current value in it
 * Check various scenario for default validation
-      * If defaultValidation is not true and customValidation is true
-      * And if custom validation method returns false, then set custom validation error message from currentFieldConfig to error in state
-      * If defaultValidation is not true and customValidation is not true
-      * Then, invoke just invoke on change event of the current field and pass event and error object of current event
+   * If defaultValidation is not true and customValidation is true
+   * And if custom validation method returns false, then set custom validation error message from currentFieldConfig to error in state
+   * If defaultValidation is not true and customValidation is not true
+   * Then, invoke just invoke on change event of the current field and pass event and error object of current event
 * Check if the current field is required, if required is true then check the length
 * If length is zero, then set error message from fieldConfig to error
 * Then check min and max with data provided in fieldConfig
