@@ -29,6 +29,11 @@
   value={fieldConfig.value}
 />
 ```
+* {error[fieldConfig.bindingKey]}
+
+* The element will display error message for each input's value
+
+* Maintained error in the state for each input
 
 
 
