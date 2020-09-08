@@ -122,7 +122,7 @@ const field = {
 <DropDown 
   option={fieldConfig.options}
   value={fieldConfig.value}
-  onChange = {(event) => {validateForm(event, fieldConfig)}}
+  onChange = {fieldConfig.onChange}
   id={fieldConfig.bindingKey}
   isPlaceholderHidden={fieldConfig.isPlaceholderHidden}
 />
