@@ -1,6 +1,6 @@
-# Problem Statement
+# Problem Statement:
      To create a form as a generic component
-# Event: 
+# Event-1: 
      onLoad
 # Jobs to be done:
       Destructure the props.
@@ -59,6 +59,8 @@
 />
 ```
  
+# Event-2:
+    On Change
 
 
 
