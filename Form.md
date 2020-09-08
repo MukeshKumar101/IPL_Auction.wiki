@@ -45,6 +45,19 @@
 />
 ```
 
+* If the **component** is a **button**, then set configurations to **button** component
+## Sample fieldConfig for dropDown component
+
+``` javascript
+
+<Button 
+  name = {fieldConfig.name}
+  disabled = {fieldConfig.disabled}
+  className={fieldConfig.className}
+  isPrimary={fieldConfig.isPrimary}
+  onClickFunction= {fieldConfig.onClick}
+/>
+```
  
 
 
