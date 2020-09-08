@@ -10,14 +10,14 @@
 1. In the render() method destructure props as field
 ## Create a Form
 1. In render()
-* Map each fieldConfig in the field to a respective HTML element using map()
-* And Invoke onFieldValue() and pass fieldConfig as an argument to it
+  * Map each fieldConfig in the field to a respective HTML element using map()
+  * And Invoke onFieldValue() and pass fieldConfig as an argument to it
 2. In onFieldValue(fieldConfig)
-* Get component from fieldConfig
-* Using component, set configuration from fieldConfig to a respective HTML element using switch case
-* And return that HTML element
-* Import Input, DropDown, Button component files
-* If the component is input, then set configurations to input
+  * Get component from fieldConfig
+  * Using component, set configuration from fieldConfig to a respective HTML element using switch case
+  * And return that HTML element
+  * Import Input, DropDown, Button component files
+  * If the component is input, then set configurations to input
 
 
 
