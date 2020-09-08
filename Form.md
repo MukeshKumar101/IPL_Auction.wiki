@@ -129,7 +129,7 @@ const field = {
 ```
 
 * If the **component** is a **button**, then set configurations to **button** component
-## Sample fieldConfig for dropDown component
+## Sample fieldConfig for button component
 
 ``` javascript
 
@@ -157,7 +157,7 @@ const field = {
 * Declare a const variable store current value in it
 * Check various scenario for default validation
    * If defaultValidation is not true and customValidation is true
-   * And if custom validation method returns false, then set custom validation error message from currentFieldConfig to error in state
+   * And if custom validation method returns false, then set custom validation error message from currentFieldConfig to error in the state
    * If defaultValidation is not true and customValidation is not true
    * Then, invoke just invoke on change event of the current field and pass event and error object of current event
 * Check if the current field is required, if required is true then check the length
