@@ -29,12 +29,21 @@
   value={fieldConfig.value}
 />
 ```
-*      {error[fieldConfig.bindingKey]}
-*      The element will display an error message for each input's value
-*      Maintained error in the state for each input
+      **.**{error[fieldConfig.bindingKey]}
+      **.**The element will display an error message for each input's value
+      **.**Maintained error in the state for each input
 
-* If the **component** is a **dropDown**, then set configurations to button component
+* If the **component** is a **dropDown**, then set configurations to **dropDown** component
 ## Sample fieldConfig for dropDown component
+``` javascript
+<DropDown 
+  option={fieldConfig.options}
+  value={fieldConfig.value}
+  onChange = {(event) => {validateForm(event, fieldConfig)}}
+  id={fieldConfig.bindingKey}
+  isPlaceholderHidden={fieldConfig.isPlaceholderHidden}
+/>
+```
 
  
 
