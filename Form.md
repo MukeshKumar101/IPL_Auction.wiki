@@ -17,7 +17,7 @@
      * Using component, set configuration from **fieldConfig** to a respective HTML element using switch case
      * And return that HTML element
      * Import **Input, DropDown, Button** component files
-     * If the component is **input**, then set configurations to input
+* If the component is **input**, then set configurations to input
 ## Sample fieldConfig for input component
 ``` javascript
 <Input 
