@@ -3,10 +3,85 @@
 
 * @param - props
 
-* props contain field
+* props contain a field
 
 * sample props
 
+``` javascript
+
+const field = {
+
+//Example Configuration for input type text box
+
+  key: "",
+
+  component: "input",
+
+  fieldName: "User Name",
+
+  id:"name",
+
+  bindingKey: "userName",
+
+  type: "text",
+
+  onChange: () => {--onchange method--},
+
+  disabled: false,
+
+  value: "Srinivasan",
+
+  defaultValidation: true,
+
+  isCustomValidationNeeded: false,
+
+  customValidation: () => {--any customValidation method--}
+
+  validation: {
+
+   min: 5,
+
+   max: 12,
+ 
+  required: true,
+
+  isEmail: false,
+
+ },
+
+  message: {
+
+   min: "User Name must contain a minimum of 5 characters",
+
+   max: "User Name should be within 12 characters",
+
+   required: "User Name should not be empty",
+
+   customValidationErrorMessage : "Address custom validation method"
+
+ },
+
+},
+{
+
+  key: "delete",
+
+  component: "button",
+
+  name : "Delete",
+
+  disabled: false,
+
+  className: //css class for button component,
+
+  isPrimary: true,
+
+  onClick : () => {-any method for onClick--},
+
+}
+}
+
+```
 # Problem Statement:
      To create a form as a generic component
 # Event-1: 
@@ -90,7 +165,7 @@
 * If length is zero, then set error message from fieldConfig to error
 * Then check min and max with data provided in fieldConfig
 * If current values do not match with min and max condition then set error message in error
-* Also check value isEmail or not, then it does not matches given pattern then set error to it
+* Also check value isEmail or not, then it does not matches the given pattern then set error to it
 * Also invoke custom validation method for a current event, if isCustomValidation is needed
 * And also check whether custom validation return to set error
 * If true, then set error else set error for the current event as an empty string value
