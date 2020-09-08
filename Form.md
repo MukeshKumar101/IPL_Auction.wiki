@@ -13,8 +13,6 @@ const field = {
 
 //Example Configuration for input type text box
 
-  key: "",
-
   component: "input",
 
   fieldName: "User Name",
