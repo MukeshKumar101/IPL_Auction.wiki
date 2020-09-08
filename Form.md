@@ -1,3 +1,12 @@
+# Heading
+* Form Component
+
+* @param - props
+
+* props contain field
+
+* sample props
+
 # Problem Statement:
      To create a form as a generic component
 # Event-1: 
