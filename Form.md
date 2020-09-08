@@ -18,6 +18,18 @@
      * And return that HTML element
      * Import **Input, DropDown, Button** component files
      * If the component is **input**, then set configurations to input
+## Sample fieldConfig for input component
+``` javascript
+<Input 
+  id={fieldConfig.bindingKey}
+  type={fieldConfig.type} 
+  fieldName={fieldConfig.fieldName}
+  disabled={fieldConfig.disabled ? "disabled": ""}
+  onChange={(event) => {validateForm(event, fieldConfig)}}
+  value={fieldConfig.value}
+/>
+```
+
 
 
 
