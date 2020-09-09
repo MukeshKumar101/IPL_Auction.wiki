@@ -9,7 +9,7 @@
 
 ``` javascript
 
-const field = {
+const field = [{
 
 //Example Configuration for input type text box
   key: "userName",
@@ -78,7 +78,7 @@ const field = {
   onClick : () => {-any method for onClick--},
 
 }
-}
+}];
 
 ```
 # Problem Statement:
